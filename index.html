@@ -3,121 +3,80 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Glamour Sound - German Riff Dist · Analytic</title>
+<title>Glamour Sound | Plugins VST3</title>
 <style>
-body{margin:0;font-family:Arial,sans-serif;background:#05070d;color:#fff;text-align:center}
-header{display:flex;justify-content:space-between;align-items:center;padding:15px 40px;background:#0a0f1e}
-header img{height:60px}
-nav a{color:#fff;text-decoration:none;margin:0 15px;font-weight:bold}
-.hero{padding:50px 20px;background:radial-gradient(circle at center,#123a7a,#05070d 70%)}
-.hero img{max-width:420px;width:90%;border-radius:15px;box-shadow:0 0 40px #1e6fff}
-h1{font-size:52px;margin:25px 0 5px}
-h2{color:#4da3ff;letter-spacing:3px}
-.versions{display:flex;flex-wrap:wrap;justify-content:center;gap:25px;padding:40px 20px}
-.version{background:#0d1526;border:1px solid #1e6fff;border-radius:15px;padding:35px;width:320px}
-.version.destacada{border:2px solid #4da3ff;box-shadow:0 0 25px #1e6fff66}
-.version.dorada{border:2px solid #d4af37;box-shadow:0 0 25px #d4af3766}
-.version h3{font-size:28px;margin:0 0 5px}
-.price{font-size:22px;color:#4da3ff;font-weight:bold;margin:10px 0}
-.price.dorado{font-size:30px;color:#ffd700;text-shadow:0 0 15px #d4af37}
-.version ul{text-align:left;line-height:1.9;padding-left:20px;color:#c7d5df}
-.btn{display:inline-block;background:#1e6fff;color:#fff;padding:16px 40px;border-radius:10px;font-size:20px;font-weight:bold;text-decoration:none;margin:20px 0 5px}
-.btn:hover{background:#4da3ff}
-.btn.donar{background:#00b09b}
-.btn.donar:hover{background:#00d4b8}
-.btn.dorado{background:linear-gradient(180deg,#ffd700,#b8860b);color:#1a1200}
-.btn.dorado:hover{background:linear-gradient(180deg,#ffe44d,#d4af37)}
-.btn.chico{padding:12px 22px;font-size:16px;margin:15px 4px 5px}
-.manual{display:block;color:#4da3ff;font-weight:bold;text-decoration:none;margin-top:15px}
-.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;padding:20px}
-.card{background:#0d1526;border:1px solid #1e6fff;border-radius:15px;padding:30px;width:260px}
-.card a{color:#4da3ff;font-weight:bold;text-decoration:none}
-footer{padding:30px;color:#888}
+    * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, Helvetica, sans-serif; }
+  body { background:#0a0a0f; color:#f5f5f5; }
+  header { padding:24px 6%; display:flex; justify-content:space-between; align-items:center; }
+  .logo { font-size:26px; font-weight:800; letter-spacing:2px; }
+  .logo span { color:#d4af37; }
+  nav a { color:#ccc; text-decoration:none; margin-left:24px; }
+  nav a:hover { color:#d4af37; }
+  .hero { text-align:center; padding:70px 20px 40px; }
+  .hero h1 { font-size:52px; letter-spacing:3px; }
+  .hero h1 span { color:#d4af37; }
+  .hero p { color:#aaa; margin-top:14px; font-size:18px; }
+  .producto { max-width:980px; margin:40px auto; padding:0 20px; }
+  .card { background:#12121a; border:1px solid #d4af37; border-radius:18px; overflow:hidden; display:grid; grid-template-columns:1fr 1fr; }
+  .card img { width:100%; height:100%; object-fit:cover; display:block; }
+  .info { padding:38px; }
+  .info h2 { font-size:34px; margin-bottom:12px; }
+  .info h2 span { color:#d4af37; }
+  .info p { color:#bbb; line-height:1.6; margin-bottom:16px; }
+  .info ul { color:#ddd; line-height:1.9; margin:0 0 22px 18px; }
+  .precio { font-size:34px; font-weight:800; color:#d4af37; margin-bottom:20px; }
+  .boton { display:inline-block; background:linear-gradient(135deg,#f6d365,#d4af37); color:#111; font-weight:800; text-decoration:none; padding:16px 34px; border-radius:999px; font-size:18px; }
+  .boton:hover { filter:brightness(1.1); }
+  .nota { color:#888; font-size:14px; margin-top:14px; }
+  footer { text-align:center; padding:60px 20px 40px; color:#888; }
+  footer a { color:#d4af37; text-decoration:none; font-size:18px; }
+  @media (max-width:760px){
+    .card { grid-template-columns:1fr; }
+    .hero h1 { font-size:36px; }
+  }
 </style>
 </head>
 <body>
+
 <header>
-<img src="logo.png" alt="Glamour Sound">
-<nav><a href="#">Inicio</a><a href="#versiones">Versiones</a><a href="#analytic">Analytic</a><a href="#packs">Preset Packs</a><a href="#manuales">Manuales</a><a href="#contacto">Contacto</a></nav>
+  <div class="logo">GLAMOUR <span>SOUND</span></div>
+  <nav>
+    <a href="#analytic">Analytic</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
 </header>
 
 <section class="hero">
-<img src="flyer.png" alt="German Riff Dist">
-<h1>German Riff Dist</h1>
-<h2>HIGH-GAIN DISTORTION · PLUGIN VST3</h2>
-<p>Distorsión de alta ganancia con cabinas 1x12 y 4x12, delay, reverb, flanger y afinador a 432 Hz.</p>
+  <h1>GLAMOUR <span>SOUND</span></h1>
+  <p>Plugins VST3 profesionales para Windows</p>
 </section>
 
-<section class="versions" id="versiones">
-
-<div class="version">
-<h3>Ver.01</h3>
-<div class="price">GRATIS</div>
-<ul>
-<li>El sonido completo, sin limitaciones</li>
-<li>3 caracteres: Suave, Clásico, Brutal</li>
-<li>Cabinas 1x12 y 4x12</li>
-<li>Reverb, delay con TAP y flanger</li>
-<li>Afinador 432 a 512 Hz</li>
-<li>Presets de fábrica y guardar los tuyos</li>
-</ul>
-<a class="btn chico" href="GermanRiffDist_V1-GlamourSound-Plugin.rar">⬇ DESCARGAR .RAR</a>
-<a class="btn chico" href="GermanRiffDist_V1-GlamourSound-Plugin.7z">⬇ DESCARGAR .7Z</a>
-<a class="manual" href="Manual%20de%20usuario.pdf" target="_blank">📖 Manual Ver.01</a>
-</div>
-
-<div class="version destacada">
-<h3>Ver.02</h3>
-<div class="price">DONACIÓN MÍNIMA USD 7</div>
-<ul>
-<li>Todo lo de la Ver.01</li>
-<li><b>Gestor profesional de presets</b></li>
-<li>Listado completo de presets</li>
-<li>Ordená tus presets como quieras</li>
-<li>Renombrar y duplicar</li>
-<li>Asterisco de preset modificado</li>
-<li>Confirmación antes de cada cambio</li>
-<li>Exportar e importar bancos .grbank</li>
-<li>Compatible con los Preset Packs</li>
-</ul>
-<a class="btn donar" href="https://ko-fi.com/s/6b8929d3bb" target="_blank">♥ DONAR Y DESCARGAR</a>
-<p style="color:#888;font-size:14px">Donación voluntaria, mínimo 7 dólares.<br>Si querés apoyar más, ¡gracias!</p>
-<a class="manual" href="Manual_Ver02.html" target="_blank">📖 Manual Ver.02</a>
-</div>
-
+<section class="producto" id="analytic">
+  <div class="card">
+    <img src="ANALYTIC%20BOX.jpg" alt="Analytic Glamour Sound">
+    <div class="info">
+      <h2>Analytic <span>Glamour Sound</span></h2>
+      <p>Know exactly how loud your track really is, before the platforms turn it down for you.</p>
+      <ul>
+        <li>Integrated LUFS, Short Term y Momentary</li>
+        <li>True Peak, LRA, PSR / PLR</li>
+        <li>Objetivos: Spotify, YouTube y Apple Music</li>
+        <li>Export TXT y JPG</li>
+        <li>Windows · VST3 · FL Studio y Reaper</li>
+      </ul>
+      <div class="precio">USD 9.99</div>
+      <a class="boton" href="https://ko-fi.com/s/0ce504350b" target="_blank">Comprar ahora</a>
+      <p class="nota">Descarga inmediata después del pago vía Ko-fi.</p>
+    </div>
+  </div>
 </section>
 
-<section class="hero" id="analytic">
-<img src="ANALYTIC%20BOX.png" alt="Analytic Glamour Sound" style="box-shadow:0 0 40px #d4af37">
-<h1>Analytic</h1>
-<h2 style="color:#ffd700">LOUDNESS METER · PLUGIN VST3</h2>
-<p>Medidor de loudness profesional en tiempo real. Sabé exactamente a qué nivel está tu mezcla antes de publicar.</p>
-</section>
+<footer id="contacto">
+  <p>Contacto</p><br>
+  <a href="mailto:glamoursoundplugins@gmail.com">glamoursoundplugins@gmail.com</a>
+  <br><br>
+  <p>© Glamour Sound</p>
+</footer>
 
-<section class="versions">
-<div class="version dorada">
-<h3>Analytic v1.0.0</h3>
-<div class="price dorado">USD 9.99</div>
-<ul>
-<li>Short Term y Momentary LUFS</li>
-<li>Integrated LUFS</li>
-<li>Loudness Range (LRA)</li>
-<li>True Peak Max en dB</li>
-<li>Gráfico de loudness en vivo</li>
-<li>Alertas de pico alto</li>
-<li>Instalador para Windows 64-bit</li>
-</ul>
-<a class="btn dorado" href="https://ko-fi.com/s/0ce504350b" target="_blank">♥ COMPRAR Y DESCARGAR</a>
-<p style="color:#888;font-size:14px">VST3 · Windows 64-bit<br>Se instala solo en tu carpeta VST3.</p>
-</div>
-</section>
-
-<section class="cards" id="packs">
-<div class="card"><h3>🎸 Preset Packs</h3><p>Presets de lujo diseñados para el German Riff Dist Ver.02. Próximamente.</p></div>
-<div class="card" id="manuales"><h3>📖 Manuales</h3><p>Guías completas de instalación y uso.</p><p><a href="Manual%20de%20usuario.pdf" target="_blank">Manual Ver.01</a></p><p><a href="Manual_Ver02.html" target="_blank">Manual Ver.02</a></p></div>
-<div class="card"><h3>🔜 Ver.03</h3><p>En camino: control con pedal MIDI. Pisá y tocá, sin tocar el mouse.</p></div>
-</section>
-
-<footer id="contacto">© 2027 Glamour Sound · Hecho por guitarristas, para guitarristas</footer>
 </body>
 </html>
