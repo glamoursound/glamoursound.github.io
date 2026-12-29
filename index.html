@@ -5,26 +5,74 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Glamour Sound</title>
 <style>
+*{box-sizing:border-box}
 body{margin:0;font-family:Arial,sans-serif;background:#05070d;color:#fff;
      min-height:100vh;display:flex;flex-direction:column;align-items:center;
-     justify-content:center;text-align:center;padding:30px 20px}
-.logo{max-width:340px;width:80%;margin-bottom:35px}
+     justify-content:center;text-align:center;padding:30px 20px;overflow:hidden;position:relative}
+
+/* Fondo tecnológico animado */
+body::before{content:"";position:fixed;inset:-50%;
+  background:
+    radial-gradient(circle at 25% 30%,#1e6fff55,transparent 35%),
+    radial-gradient(circle at 75% 70%,#e01e2655,transparent 35%),
+    radial-gradient(circle at 60% 20%,#d4af3733,transparent 30%);
+  animation:girar 22s linear infinite;z-index:0}
+body::after{content:"";position:fixed;inset:0;z-index:0;
+  background:
+    linear-gradient(#1e6fff14 1px,transparent 1px),
+    linear-gradient(90deg,#1e6fff14 1px,transparent 1px);
+  background-size:46px 46px;
+  mask-image:radial-gradient(circle at center,#000 30%,transparent 78%);
+  -webkit-mask-image:radial-gradient(circle at center,#000 30%,transparent 78%);
+  animation:rejilla 3.5s linear infinite}
+@keyframes girar{to{transform:rotate(360deg)}}
+@keyframes rejilla{to{background-position:0 46px,46px 0}}
+
+.contenido{position:relative;z-index:1;animation:entrar 1s ease both}
+@keyframes entrar{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+
+.logo{max-width:360px;width:82%;margin-bottom:18px;
+  filter:drop-shadow(0 0 26px #1e6fff88);
+  animation:flotar 4.5s ease-in-out infinite}
+@keyframes flotar{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}
+
+.tagline{letter-spacing:5px;font-size:14px;color:#9fc6ff;margin:0 0 38px;text-transform:uppercase}
+.tagline span{color:#ffd700}
+
 .botones{display:flex;gap:22px;flex-wrap:wrap;justify-content:center}
-.btn{display:inline-block;min-width:210px;padding:18px 34px;border-radius:12px;
-     font-size:21px;font-weight:bold;text-decoration:none;color:#fff;
-     background:#0d1526;border:2px solid #1e6fff}
-.btn:hover{background:#1e6fff}
-.btn.rojo{border-color:#e01e26}
-.btn.rojo:hover{background:#e01e26}
+.btn{position:relative;overflow:hidden;display:inline-block;min-width:215px;
+  padding:19px 36px;border-radius:14px;font-size:21px;font-weight:bold;
+  letter-spacing:2px;text-decoration:none;color:#fff;
+  background:rgba(13,21,38,.72);backdrop-filter:blur(8px);
+  border:2px solid #1e6fff;box-shadow:0 0 18px #1e6fff44,inset 0 0 18px #1e6fff22;
+  transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-5px) scale(1.04);background:#1e6fff;
+  box-shadow:0 14px 34px #1e6fff77,0 0 30px #1e6fff}
+.btn.rojo{border-color:#e01e26;box-shadow:0 0 18px #e01e2644,inset 0 0 18px #e01e2622}
+.btn.rojo:hover{background:#e01e26;box-shadow:0 14px 34px #e01e2677,0 0 30px #e01e26}
+
+/* Brillo que barre el botón */
+.btn::after{content:"";position:absolute;top:0;left:-90%;width:55%;height:100%;
+  background:linear-gradient(100deg,transparent,#ffffff55,transparent);
+  transform:skewX(-22deg);transition:left .55s}
+.btn:hover::after{left:135%}
+
+.pie{margin-top:42px;color:#7d8aa0;font-size:13px;letter-spacing:3px}
+.pie b{color:#ffd700}
 </style>
 </head>
 <body>
 
-<img class="logo" src="logo.png" alt="Glamour Sound">
+<div class="contenido">
+  <img class="logo" src="logo.png" alt="Glamour Sound">
+  <p class="tagline">Plugins VST3 <span>·</span> Hecho para servir y lucir</p>
 
-<div class="botones">
-  <a class="btn" href="es.html">ESPAÑOL</a>
-  <a class="btn rojo" href="en.html">ENGLISH</a>
+  <div class="botones">
+    <a class="btn" href="es.html">ESPAÑOL</a>
+    <a class="btn rojo" href="en.html">ENGLISH</a>
+  </div>
+
+  <p class="pie">GERMAN RIFF DIST <b>·</b> ANALYTIC <b>·</b> SUPER TWEED <b>·</b> GLAMOUR PITCHER</p>
 </div>
 
 </body>
