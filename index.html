@@ -31,7 +31,8 @@ body::after{content:"";position:fixed;inset:0;z-index:0;
 .contenido{position:relative;z-index:1;animation:entrar 1s ease both}
 @keyframes entrar{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
 
-.logo{max-width:360px;width:82%;margin-bottom:18px;
+.logo{max-width:360px;width:82%;margin-bottom:18px;border-radius:28px;
+  mix-blend-mode:screen;
   filter:drop-shadow(0 0 26px #1e6fff88);
   animation:flotar 4.5s ease-in-out infinite}
 @keyframes flotar{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}
