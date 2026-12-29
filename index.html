@@ -3,41 +3,178 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Glamour Sound</title>
+<title>Glamour Sound - German Riff Dist · Analytic · Super Tweed · Glamour Pitcher</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;background:#05070d;color:#fff;min-height:100vh;
-     display:flex;flex-direction:column;align-items:center;justify-content:center;
-     text-align:center;padding:30px 20px;
-     background-image:radial-gradient(circle at center,#123a7a 0%,#05070d 70%)}
-.logo{max-width:340px;width:80%;margin-bottom:10px;
-      filter:drop-shadow(0 0 30px #1e6fff66)}
-h1{font-size:44px;letter-spacing:4px;margin:10px 0 6px}
-.sub{color:#4da3ff;letter-spacing:4px;font-weight:bold;margin-bottom:42px}
-.idiomas{display:flex;gap:22px;flex-wrap:wrap;justify-content:center}
-.btn{display:inline-block;min-width:210px;padding:18px 34px;border-radius:12px;
-     font-size:21px;font-weight:bold;text-decoration:none;color:#fff;
-     background:#0d1526;border:2px solid #1e6fff;transition:all .2s}
-.btn:hover{background:#1e6fff;box-shadow:0 0 28px #1e6fff88;transform:translateY(-2px)}
-.btn.rojo{border-color:#e01e26}
-.btn.rojo:hover{background:#e01e26;box-shadow:0 0 28px #e01e2688}
-.btn small{display:block;font-size:13px;font-weight:normal;color:#c7d5df;
-           letter-spacing:2px;margin-top:5px}
-footer{margin-top:52px;color:#888;font-size:14px}
+body{margin:0;font-family:Arial,sans-serif;background:#05070d;color:#fff;text-align:center}
+header{display:flex;justify-content:space-between;align-items:center;padding:15px 40px;background:#0a0f1e}
+header img{height:60px}
+nav a{color:#fff;text-decoration:none;margin:0 15px;font-weight:bold}
+nav a.idioma{color:#ff2a30;border:1px solid #e01e26;border-radius:8px;padding:6px 12px}
+.hero{padding:50px 20px;background:radial-gradient(circle at center,#123a7a,#05070d 70%)}
+.hero.rojo{background:radial-gradient(circle at center,#7a0d14,#05070d 70%)}
+.hero img{max-width:420px;width:90%;border-radius:15px;box-shadow:0 0 40px #1e6fff}
+.hero.rojo img{max-width:520px;box-shadow:0 0 40px #e01e26}
+h1{font-size:52px;margin:25px 0 5px}
+h2{color:#4da3ff;letter-spacing:3px}
+h2.rojo{color:#ff2a30}
+.versions{display:flex;flex-wrap:wrap;justify-content:center;gap:25px;padding:40px 20px}
+.version{background:#0d1526;border:1px solid #1e6fff;border-radius:15px;padding:35px;width:320px}
+.version.destacada{border:2px solid #4da3ff;box-shadow:0 0 25px #1e6fff66}
+.version.dorada{border:2px solid #d4af37;box-shadow:0 0 25px #d4af3766}
+.version.roja{background:#160507;border:2px solid #e01e26;box-shadow:0 0 25px #e01e2666}
+.version h3{font-size:28px;margin:0 0 5px}
+.price{font-size:22px;color:#4da3ff;font-weight:bold;margin:10px 0}
+.price.dorado{font-size:30px;color:#ffd700;text-shadow:0 0 15px #d4af37}
+.price.rojo{font-size:30px;color:#ff2a30;text-shadow:0 0 15px #e01e26}
+.version ul{text-align:left;line-height:1.9;padding-left:20px;color:#c7d5df}
+.btn{display:inline-block;background:#1e6fff;color:#fff;padding:16px 40px;border-radius:10px;font-size:20px;font-weight:bold;text-decoration:none;margin:20px 0 5px}
+.btn:hover{background:#4da3ff}
+.btn.donar{background:#00b09b}
+.btn.donar:hover{background:#00d4b8}
+.btn.dorado{background:linear-gradient(180deg,#ffd700,#b8860b);color:#1a1200}
+.btn.dorado:hover{background:linear-gradient(180deg,#ffe44d,#d4af37)}
+.btn.rojo{background:#e01e26}
+.btn.rojo:hover{background:#ff2a30}
+.btn.chico{padding:12px 22px;font-size:16px;margin:15px 4px 5px}
+.manual{display:block;color:#4da3ff;font-weight:bold;text-decoration:none;margin-top:15px}
+.manual.rojo{color:#ff2a30}
+footer{padding:30px;color:#888}
+footer a{color:#4da3ff;font-weight:bold;text-decoration:none}
 </style>
 </head>
 <body>
+<header>
+<img src="logo.png" alt="Glamour Sound">
+<nav><a href="#">Inicio</a><a href="#versiones">Versiones</a><a href="#analytic">Analytic</a><a href="#supertweed">Super Tweed</a><a href="#pitcher">Glamour Pitcher</a><a href="#contacto">Contacto</a><a class="idioma" href="en.html">EN</a></nav>
+</header>
 
-<img class="logo" src="logo.png" alt="Glamour Sound">
-<h1>GLAMOUR SOUND</h1>
-<p class="sub">PLUGINS VST3</p>
+<section class="hero">
+<img src="flyer.png" alt="German Riff Dist">
+<h1>German Riff Dist</h1>
+<h2>HIGH-GAIN DISTORTION · PLUGIN VST3</h2>
+<p>Distorsión de alta ganancia con cabinas 1x12 y 4x12, delay, reverb, flanger y afinador a 432 Hz.</p>
+</section>
 
-<div class="idiomas">
-  <a class="btn" href="es.html">ESPAÑOL<small>ENTRAR</small></a>
-  <a class="btn rojo" href="en.html">ENGLISH<small>ENTER</small></a>
+<section class="versions" id="versiones">
+
+<div class="version">
+<h3>Ver.01</h3>
+<div class="price">GRATIS</div>
+<ul>
+<li>El sonido completo, sin limitaciones</li>
+<li>3 caracteres: Suave, Clásico, Brutal</li>
+<li>Cabinas 1x12 y 4x12</li>
+<li>Reverb, delay con TAP y flanger</li>
+<li>Afinador 432 a 512 Hz</li>
+<li>Presets de fábrica y guardar los tuyos</li>
+</ul>
+<a class="btn chico" href="GermanRiffDist_V1-GlamourSound-Plugin.rar">⬇ DESCARGAR .RAR</a>
+<a class="btn chico" href="GermanRiffDist_V1-GlamourSound-Plugin.7z">⬇ DESCARGAR .7Z</a>
+<a class="manual" href="Manual%20de%20usuario.pdf" target="_blank">📖 Manual Ver.01</a>
 </div>
 
-<footer>© 2027 Glamour Sound</footer>
+<div class="version destacada">
+<h3>Ver.02</h3>
+<div class="price">DONACIÓN MÍNIMA USD 7</div>
+<ul>
+<li>Todo lo de la Ver.01</li>
+<li><b>Gestor profesional de presets</b></li>
+<li>Listado completo de presets</li>
+<li>Ordena tus presets como quieras</li>
+<li>Renombrar y duplicar</li>
+<li>Asterisco de preset modificado</li>
+<li>Confirmación antes de cada cambio</li>
+<li>Exportar e importar bancos .grbank</li>
+<li>Compatible con los Preset Packs</li>
+</ul>
+<a class="btn donar" href="https://ko-fi.com/s/6b8929d3bb" target="_blank">♥ DONAR Y DESCARGAR</a>
+<p style="color:#888;font-size:14px">Donación voluntaria, mínimo 7 dólares.<br>Si quieres apoyar más, ¡gracias!</p>
+<a class="manual" href="Manual_Ver02.html" target="_blank">📖 Manual Ver.02</a>
+</div>
 
+</section>
+
+<section class="hero" id="analytic">
+<img src="ANALYTIC%20BOX.png" alt="Analytic Glamour Sound" style="box-shadow:0 0 40px #d4af37">
+<h1>Analytic</h1>
+<h2 style="color:#ffd700">LOUDNESS METER · PLUGIN VST3</h2>
+<p>Medidor de loudness profesional en tiempo real. Conoce exactamente a qué nivel está tu mezcla antes de publicar.</p>
+</section>
+
+<section class="versions">
+<div class="version dorada">
+<h3>Analytic v1.0.0</h3>
+<div class="price dorado">USD 9.99</div>
+<ul>
+<li>Short Term y Momentary LUFS</li>
+<li>Integrated LUFS</li>
+<li>Loudness Range (LRA)</li>
+<li>True Peak Max en dB</li>
+<li>Gráfico de loudness en vivo</li>
+<li>Alertas de pico alto</li>
+<li>Instalador para Windows 64-bit</li>
+</ul>
+<a class="btn dorado" href="https://ko-fi.com/s/0ce504350b" target="_blank">♥ COMPRAR Y DESCARGAR</a>
+<p style="color:#888;font-size:14px">VST3 · Windows 64-bit<br>Se instala solo en tu carpeta VST3.</p>
+</div>
+</section>
+
+<section class="hero" id="supertweed">
+<img src="flyer_hor.png" alt="Super Tweed Glamour Sound" style="box-shadow:0 0 40px #d4af37">
+<h1>Super Tweed</h1>
+<h2 style="color:#ffd700">VINTAGE TWEED AMP · PLUGIN VST3</h2>
+<p>El amplificador tweed clásico: limpio cálido, ruptura dulce, trémolo y reverb. Hecho para servir y lucir.</p>
+</section>
+
+<section class="versions">
+<div class="version dorada">
+<h3>Super Tweed 1.0</h3>
+<div class="price dorado">USD 9.99</div>
+<ul>
+<li>Gain, Bass, Middle, Treble, Reverb y Volume</li>
+<li>Trémolo vintage</li>
+<li>Botón BRIGHT</li>
+<li>4 presets: Clean Tweed, Blues Breakup, Surf Reverb y Cranked</li>
+<li>Afinador de 432 a 532 Hz</li>
+<li>Instalador para Windows 64-bit</li>
+<li>Manual de usuario incluido</li>
+</ul>
+<a class="btn dorado" href="https://ko-fi.com/s/f5734638e8" target="_blank">♥ COMPRAR Y DESCARGAR</a>
+<p style="color:#888;font-size:14px">VST3 · Windows 64-bit<br>Se instala solo en tu carpeta VST3.</p>
+<a class="manual" href="Super%20Tweed%20-%20Manual%20de%20usuario.pdf" target="_blank">📖 Manual Super Tweed</a>
+</div>
+</section>
+
+<section class="hero rojo" id="pitcher">
+<img src="Flyer%20pitcher.png" alt="Glamour Pitcher">
+<h1>Glamour Pitcher</h1>
+<h2 class="rojo">VOCAL HARMONIZER · PLUGIN VST3</h2>
+<p>Armonizador vocal estilo glam metal: dos voces, coro ancho y pitch tuner en vivo. Hecho para servir y lucir.</p>
+</section>
+
+<section class="versions">
+<div class="version roja">
+<h3>Glamour Pitcher 1.0</h3>
+<div class="price rojo">GRATIS</div>
+<ul>
+<li>2 voces con pitch de -12 a +12 semitonos</li>
+<li>LEVEL y PAN independientes por voz</li>
+<li>Modo 1 VOZ / 2 VOCES para armonías</li>
+<li>BLEND, DETUNE y WIDTH para coro ancho</li>
+<li>Pitch tuner con nota, Hz y cents</li>
+<li>Osciloscopio en tiempo real</li>
+<li>Instalador para Windows 64-bit</li>
+<li>Manual de usuario incluido</li>
+</ul>
+<a class="btn rojo" href="GlamourSound-Pitcher.rar">⬇ DESCARGAR GRATIS</a>
+<p style="color:#888;font-size:14px">VST3 · Windows 64-bit<br>Se instala solo en tu carpeta VST3.</p>
+<a class="manual rojo" href="Manual%20de%20usuario.pdf" target="_blank">📖 Manual Glamour Pitcher</a>
+</div>
+</section>
+
+<footer id="contacto">
+<p>Contacto: <a href="mailto:glamoursoundplugins@gmail.com">glamoursoundplugins@gmail.com</a></p>
+<p>© 2027 Glamour Sound · Hecho para servir y lucir.</p>
+</footer>
 </body>
 </html>
